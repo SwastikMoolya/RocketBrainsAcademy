@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login - Rocket Brains Academy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div></div>
+  <div style="color:var(--accent); font-weight:600;">Rocket Brains Academy</div>
+</header>
+
+<div class="card">
+  <h2>Login</h2>
+  <form onsubmit="event.preventDefault(); loginUser();">
+    <input id="name" placeholder="Name" required style="width:100%;padding:10px;margin:8px 0;">
+    <input id="email" type="email" placeholder="Email" required style="width:100%;padding:10px;margin:8px 0;">
+    <input id="password" type="password" placeholder="Password" required style="width:100%;padding:10px;margin:8px 0;">
+    <button type="submit">Login</button>
+  </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

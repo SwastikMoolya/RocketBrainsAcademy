@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard - Rocket Brains Academy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div id="userGreeting">Hi User</div>
+  <nav>
+    <a onclick="blocked()">Courses</a>
+    <a onclick="blocked()">Live</a>
+    <a onclick="blocked()">Recordings</a>
+  </nav>
+  <div style="color:var(--accent); font-weight:600;">Rocket Brains Academy</div>
+</header>
+
+<h2 style="text-align:center;margin:20px 0;">Available Courses</h2>
+<div class="courses">
+  <div class="course">
+    <h3>Web Development</h3>
+    <small>Instructor: John Doe</small><br>
+    <p>Fee: ₹1000</p>
+    <button onclick="buyCourse('Web Development')">Buy Now</button>
+  </div>
+  <div class="course">
+    <h3>Data Science</h3>
+    <small>Instructor: Jane Smith</small><br>
+    <p>Fee: ₹1500</p>
+    <button onclick="buyCourse('Data Science')">Buy Now</button>
+  </div>
+  <div class="course">
+    <h3>AI & ML</h3>
+    <small>Instructor: Alan Turing</small><br>
+    <p>Fee: ₹2000</p>
+    <button onclick="buyCourse('AI & ML')">Buy Now</button>
+  </div>
+  <div class="course">
+    <h3>Cloud Computing</h3>
+    <small>Instructor: Grace Hopper</small><br>
+    <p>Fee: ₹1200</p>
+    <button onclick="buyCourse('Cloud Computing')">Buy Now</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Course Details</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="card" style="max-width:700px;">
+  <h2 id="courseTitle">Course Name</h2>
+  <p>This is a detailed description of the course. You’ll learn amazing skills here.</p>
+</div>
+<div class="card" style="max-width:400px;">
+  <h3>Enroll Now</h3>
+  <form onsubmit="event.preventDefault(); goToPayment();">
+    <input placeholder="Your Name" required style="width:100%;padding:10px;margin:8px 0;">
+    <input placeholder="Phone Number" required style="width:100%;padding:10px;margin:8px 0;">
+    <button type="submit" id="payBtn">Pay Amount</button>
+  </form>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
