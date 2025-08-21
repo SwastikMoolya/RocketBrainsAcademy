@@ -37,9 +37,10 @@ function goToPayment() {
 async function startPayment() {
   try {
     // 1) Create order on backend
-    const orderRes = await fetch("http://localhost:5000/api/payment/create-order", {
+    const orderRes = await fetch("https://rocketbrainsacademy.onrender.com/create-order", {
       method: "POST",
-      headers: { "Content-Type": "application/json" }
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ amount: 50000 }) // example ₹500
     });
     const orderData = await orderRes.json();
 
@@ -57,7 +58,8 @@ async function startPayment() {
       description: "Course Purchase",
       order_id: orderData.order_id,
       handler: function (response) {
-        document.getElementById("msg").textContent = "✅ Payment Successful! ID: " + response.razorpay_payment_id;
+        document.getElementById("msg").textContent =
+          "✅ Payment Successful! ID: " + response.razorpay_payment_id;
       },
       theme: { color: "#6aa6ff" }
     };
